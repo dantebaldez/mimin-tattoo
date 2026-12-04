@@ -1,0 +1,133 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid rgba(212, 164, 90, 0.28);
+  background: rgba(11, 11, 11, 0.94);
+  backdrop-filter: blur(14px);
+}
+
+.inner {
+  width: min(100% - 48px, 1240px);
+  min-height: 88px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand {
+  display: grid;
+  gap: 1px;
+  color: #e8dcca;
+  text-decoration: none;
+  line-height: 1;
+}
+
+.brandSubtitle {
+  color: #d4a45a;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.brandName {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  font-size: 34px;
+  letter-spacing: 0.04em;
+}
+
+.brandName span {
+  margin-left: 3px;
+  color: #d4a45a;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  vertical-align: top;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3vw, 40px);
+}
+
+.nav a {
+  color: #e8dcca;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 160ms ease;
+}
+
+.nav a:hover {
+  color: #d4a45a;
+}
+
+.bookingLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  border: 1px solid #d4a45a;
+  color: #e8dcca;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.bookingLink:hover {
+  background: #d4a45a;
+  color: #0b0b0b;
+}
+
+@media (max-width: 680px) {
+  .inner {
+    width: min(100% - 32px, 1240px);
+    min-height: 76px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0 16px;
+    padding-block: 12px;
+  }
+
+  .brandName {
+    font-size: 29px;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 14px;
+  }
+
+  .nav a {
+    font-size: 10px;
+  }
+
+  .bookingLink {
+    gap: 8px;
+    padding: 11px 12px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .inner {
+    width: min(100% - 24px, 1240px);
+  }
+
+  .brandSubtitle {
+    font-size: 8px;
+  }
+
+  .bookingLink {
+    padding: 10px;
+  }
+}
